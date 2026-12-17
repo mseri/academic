@@ -18,14 +18,14 @@ h5 {
 }
 a {
     text-decoration: none;
-    color: #555;
+    color: #2b7bbd;
     font-style: italic;
 }
-a:hover {
-    color: #777;
-}
 a:visited {
-    color: #777;
+    color: #8a5cb8;
+}
+a:hover {
+    color: #1f6fb2;
 }
 .project-subsection li a {
     text-decoration-line: underline;
