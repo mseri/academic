@@ -7,7 +7,7 @@
       {%- for item in site.data.nav %}
       {%- assign current = false %}
       {%- if page_url == item.url %}{% assign current = true %}{% endif %}
-      <li class="pure-menu-item{% if current %} pure-menu-selected{% if page.sections %} has-sections{% endif %}{% endif %}">
+      <li class="pure-menu-item{% if current %} pure-menu-selected{% endif %}">
         <a href="{{ item.url | relative_url }}" title="{{ item.title }}" class="pure-menu-link"{% if current %} aria-current="page"{% endif %}>{{ item.label }}</a>
         {%- if current and page.sections %}
         <ul class="pure-menu-list subnav">
