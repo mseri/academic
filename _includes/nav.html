@@ -1,0 +1,23 @@
+<header class="sidebar pure-menu">
+  <a class="pure-menu-heading" href="{{ '/index.htm' | relative_url }}">Marcello Seri<br>Academic Page</a>
+  <nav aria-label="Main">
+    <ul class="pure-menu-list">
+      {%- assign page_url = page.url %}
+      {%- if page_url == "/" %}{% assign page_url = "/index.htm" %}{% endif %}
+      {%- for item in site.data.nav %}
+      {%- assign current = false %}
+      {%- if page_url == item.url %}{% assign current = true %}{% endif %}
+      <li class="pure-menu-item{% if current %} pure-menu-selected{% if page.sections %} has-sections{% endif %}{% endif %}">
+        <a href="{{ item.url | relative_url }}" title="{{ item.title }}" class="pure-menu-link"{% if current %} aria-current="page"{% endif %}>{{ item.label }}</a>
+        {%- if current and page.sections %}
+        <ul class="pure-menu-list subnav">
+          {%- for s in page.sections %}
+          <li class="pure-menu-item"><a href="#{{ s.id }}" class="pure-menu-link">{{ s.label }}</a></li>
+          {%- endfor %}
+        </ul>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </nav>
+</header>

@@ -1,0 +1,17 @@
+title: Marcello Seri Academic Page
+description: Marcello Seri, academic pages
+keywords: Marcello Seri, mathematical physics, analysis, spectral theory, differential geometry
+url: https://academic.mseri.me
+baseurl: ""
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

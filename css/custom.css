@@ -47,39 +47,91 @@ br {
 .pure-menu-link:focus {
     background-color: transparent;
 }
-.pure-menu li {
-    margin-bottom: -0.5em;
-    margin-left: 0.5em;
-}
 
-.content {
-    padding: 2em 2em 0;
-}
-.content li {
-    list-style: circle;
-    margin-bottom: 0.5em;
-}
-.body {
-    margin-top: 2em;
+/* Layout: mobile first, one column with the menu on top */
+#layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
 }
 .sidebar {
-    padding: 2em 1em 0;
+    padding: 1em 0.5em 0.5em;
+    border-bottom: 1px solid #eee;
+}
+.sidebar .pure-menu-heading,
+.sidebar .pure-menu-heading:visited {
+    color: #565d64;
+    font-style: normal;
+    padding: 0.5em;
+}
+.sidebar .pure-menu-list > .pure-menu-item {
     display: inline-block;
+}
+.sidebar .pure-menu-link {
+    padding: 0.3em 0.5em;
+}
+.sidebar .subnav {
+    display: none;
+}
+.has-sections > .pure-menu-link::before {
+    content: "▿ ";
+}
+.subnav .pure-menu-link::before {
+    content: "• ";
+}
+.content {
+    min-width: 0;
+    padding: 1em 1em 0;
 }
 .footer {
     font-size: 70%;
     color: #777;
-    padding: 2em 1em 0;
+    padding: 2em 1em 1em;
+}
+
+/* Wide screens: sidebar on the left */
+@media screen and (min-width: 48em) {
+    #layout {
+        grid-template-columns: max-content minmax(0, 56rem);
+    }
+    .sidebar {
+        padding: 2em 1em 0;
+        border-bottom: none;
+    }
+    .sidebar .pure-menu-heading {
+        padding: 0.5em 1em;
+    }
+    .sidebar .pure-menu-list > .pure-menu-item {
+        display: block;
+    }
+    .sidebar li {
+        margin-bottom: -0.5em;
+        margin-left: 0.5em;
+    }
+    .sidebar .pure-menu-link {
+        padding: 0.5em 1em;
+    }
+    .sidebar .subnav {
+        display: block;
+    }
+    .content {
+        padding: 2em 2em 0;
+    }
+    .footer {
+        grid-column: 1 / -1;
+        padding-bottom: 0;
+    }
+}
+
+.content li {
+    list-style: circle;
+    margin-bottom: 0.5em;
 }
 
 .profile-image {
     float: right;
     margin-top: 0.5em;
     width: 100%;
-}
-.address {
-    font-style: italic;
-    color: #777;
+    height: auto;
 }
 .caption {
     font-size: 90%;
@@ -88,40 +140,98 @@ br {
     text-align: center;
 }
 .inset {
-    margin: 20px;
+    margin: 1em 0;
+}
+.subtitle {
+    margin-top: -10px;
+    color: #777;
+}
+.section {
+    margin-top: 2.5em;
+}
+.block {
+    margin-bottom: 1em;
+}
+.notice {
+    text-align: center;
+    margin: 1em 0 2em 0;
+    border: 1px #777 solid;
+    background-color: #efefef;
+    padding: 1em;
+}
+.video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+.research-map {
+    margin: 1em auto 0;
+}
+.posters {
+    display: flex;
+    align-items: flex-start;
+    gap: 1em;
+}
+.posters img {
+    flex: 0 1 12em;
+    min-width: 0;
+    height: auto;
+}
+.spotify {
+    border: 0;
+    border-radius: 12px;
+}
+@media screen and (min-width: 48em) {
+    .inset {
+        margin: 20px;
+    }
+    .podcast-text {
+        margin-left: 10px;
+    }
+    .research-map {
+        width: 95%;
+        margin: 0 0 0 auto;
+    }
+    .posters {
+        display: block;
+        margin: 20px 0;
+    }
+    .posters img {
+        display: block;
+        width: 100%;
+        margin-bottom: 20px;
+    }
 }
 
 /* Collapsible sections */
-.collapsible-header {
+.collapsible > summary {
     cursor: pointer;
     user-select: none;
-    display: flex;
-    align-items: center;
-    margin: 0;
+    list-style: none;
+    font-size: 0.83em;
+    font-weight: bold;
     margin-left: 10px;
 }
-
-.collapsible-header::before {
+.collapsible > summary::-webkit-details-marker {
+    display: none;
+}
+.collapsible > summary::before {
     content: "▶";
     margin-right: 0.5em;
     font-size: 0.8em;
     transition: transform 0.3s ease;
     display: inline-block;
 }
-
-.collapsible-header.expanded::before {
+.collapsible[open] > summary::before {
     transform: rotate(90deg);
 }
-
 .collapsible-content {
-    max-height: 0;
-    overflow: hidden;
-    transition: max-height 0.3s ease;
     margin-left: 40px;
 }
-
-.collapsible-content.expanded {
-    max-height: none;
+@media screen and (max-width: 35.5em) {
+    .collapsible-content {
+        margin-left: 1em;
+    }
 }
 
 .project-subsection {
@@ -133,4 +243,21 @@ br {
     margin: 0.5em 0 0.3em 0;
     color: #333;
     font-size: 1em;
+}
+
+/* Event pages */
+.event-title {
+    margin-bottom: 0;
+}
+.event-title + h2 {
+    padding-top: 0;
+}
+.koch-divider {
+    display: block;
+    height: 5em;
+    width: 80%;
+    margin: 0 auto;
+}
+.koch-divider.flipped {
+    transform: scaleY(-1);
 }

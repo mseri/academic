@@ -1,81 +1,29 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <meta name="generator" content="HTML Tidy for HTML5 for Apple macOS version 5.8.0">
-  <title>Marcello Seri Academic Page - Contact</title>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta name="description" lang="en-UK" content="Marcello Seri, academic pages">
-  <meta name="keywords" lang="en-UK" content="Marcello Seri, mathematical physics, analysis, spectral theory, differential geometry">
-  <meta http-equiv="Permissions-Policy" content="interest-cohort=()">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.0.0/build/pure-min.css" integrity="sha384-X38yfunGUhNzHpBaEBsWLO+A0HDYOQi8ufWDkZ0k9e0eXz/tH3II7uKZ9msv++Ls" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.0.0/build/grids-responsive-min.css">
-  <link href="css/custom.css" rel="stylesheet" type="text/css">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-  <link rel="manifest" href="/site.webmanifest">
-</head>
-<body>
-  <div id="layout" class="pure-g">
-    <div class="pure-menu sidebar pure-md-1-6">
-      <span class="pure-menu-heading">Marcello Seri<br>
-      Academic Page</span>
-      <ul class="pure-menu-list">
-        <li class="pure-menu-item">
-          <a href="index.htm" title="Home Page" class="pure-menu-link">Home</a>
-        </li>
-        <li class="pure-menu-item">
-          <a href="cv.htm" title="Curriculum Vitae" class="pure-menu-link">CV</a>
-        </li>
-        <li class="pure-menu-item">
-          <a href="pub.htm" title="Research" class="pure-menu-link">Research</a>
-        </li>
-        <li class="pure-menu-item">
-          <a href="teaching.htm" title="Teaching" class="pure-menu-link">Teaching</a>
-        </li>
-        <li class="pure-menu-item">
-          <a href="pe.htm" title="Teaching" class="pure-menu-link">Public Engagement</a>
-        </li>
-        <li class="pure-menu-item">
-          <a href="links.htm" title="Useful Links" class="pure-menu-link">Misc</a>
-        </li>
-        <li class="pure-menu-item pure-menu-selected">
-          <a href="contact.htm" title="Contact" class="pure-menu-link">Contact</a>
-        </li>
-      </ul>
-    </div>
-    <div class="content pure-u-5-8">
-      <h3>Contact</h3>
-      <p>I receive a large number of unsolicited emails, many of them generic or clearly mass-produced. To keep my inbox manageable, my email address is no longer on the front page. Please read the notes below before writing: if your message fits one of the categories I cannot answer, it will most likely remain unanswered.</p>
-      <p>
-        <button type="button" class="pure-button" id="show-email" onclick="showEmail()">Show email address</button> <span id="email-address"></span>
-      </p>
-      <h4>PhD positions</h4>
-      <p><strong>Please do not email me asking for a PhD position or for supervision.</strong> When I have a funded position, it is advertised publicly (on the <a href="https://www.rug.nl/about-ug/work-with-us/job-opportunities/">University of Groningen vacancies page</a> and on standard websites and mailing-lists) and applications must go through the official portal. CVs and research proposals sent to me by email will not be considered.</p>
-      <h4>Postdoctoral positions</h4>
-      <p>Funded postdoc positions are also advertised publicly and must be applied for through the official channels. If you are planning to apply for your own fellowship (e.g. Marie Skłodowska-Curie, NWO Veni, or similar) with me as host, you are welcome to get in touch, provided that your project fits with my research and expertise: spectral theory and spectral geometry, sub-Riemannian geometry, Hamiltonian and contact dynamics, and related topics in mathematical physics. Please explain concretely why you want to work with me and what you would like to do; generic proposals will not get a reply.</p>
-      <h4>Internships</h4>
-      <p>I do not offer paid internships. Research visits by external master students are rare and require a strong background in mathematics, independent funding, and a real interest in my current research.</p>
-      <h4>Students in Groningen</h4>
-      <p>If you are a bachelor or master student at the University of Groningen interested in a thesis project, please <strong>do write to me</strong>. The <a href="teaching.htm">teaching page</a> lists the topics I usually supervise.</p>
-      <h4>Everything else</h4>
-      <p>I am always happy to receive emails about my papers, mathematical questions, collaborations, seminar invitations, teaching, the formalisation of mathematics, and other academic matters. Short, specific and personally written messages are the most likely to get an answer, and any answer you get will be personally typed by me! Note however that due to the large inflow of emails I receive, I can be slow in replying.</p>
-      <p class="caption" style="margin-top: 40px;">The idea for this page comes from <a href="https://riannedeheide.github.io/contact.html">Rianne de Heide's contact page</a>.</p>
-    </div>
-    <div class="footer pure-u-1">
-      © <a rel="me" href="https://mathstodon.xyz/@mseri">Marcello Seri</a> - built with purecss.io
-    </div>
-  </div>
-  <script>
-  function showEmail() {
-    var user = ["m", "seri"].join(".");
-    var domain = ["rug", "nl"].join(".");
-    var addr = user + "@" + domain;
-    var span = document.getElementById("email-address");
-    span.innerHTML = '<a href="mailto:' + addr + '">' + addr + '</a>';
-    document.getElementById("show-email").style.display = "none";
-  }
-  </script>
-</body>
-</html>
+---
+title: "Marcello Seri Academic Page - Contact"
+---
+<h3>Contact</h3>
+<p>I receive a large number of unsolicited emails, many of them generic or clearly mass-produced. To keep my inbox manageable, my email address is no longer on the front page. Please read the notes below before writing: if your message fits one of the categories I cannot answer, it will most likely remain unanswered.</p>
+<p>
+  <button type="button" class="pure-button" id="show-email" onclick="showEmail()">Show email address</button> <span id="email-address"></span>
+</p>
+<h4>PhD positions</h4>
+<p><strong>Please do not email me asking for a PhD position or for supervision.</strong> When I have a funded position, it is advertised publicly (on the <a href="https://www.rug.nl/about-ug/work-with-us/job-opportunities/">University of Groningen vacancies page</a> and on standard websites and mailing-lists) and applications must go through the official portal. CVs and research proposals sent to me by email will not be considered.</p>
+<h4>Postdoctoral positions</h4>
+<p>Funded postdoc positions are also advertised publicly and must be applied for through the official channels. If you are planning to apply for your own fellowship (e.g. Marie Skłodowska-Curie, NWO Veni, or similar) with me as host, you are welcome to get in touch, provided that your project fits with my research and expertise: spectral theory and spectral geometry, sub-Riemannian geometry, Hamiltonian and contact dynamics, and related topics in mathematical physics. Please explain concretely why you want to work with me and what you would like to do; generic proposals will not get a reply.</p>
+<h4>Internships</h4>
+<p>I do not offer paid internships. Research visits by external master students are rare and require a strong background in mathematics, independent funding, and a real interest in my current research.</p>
+<h4>Students in Groningen</h4>
+<p>If you are a bachelor or master student at the University of Groningen interested in a thesis project, please <strong>do write to me</strong>. The <a href="teaching.htm">teaching page</a> lists the topics I usually supervise.</p>
+<h4>Everything else</h4>
+<p>I am always happy to receive emails about my papers, mathematical questions, collaborations, seminar invitations, teaching, the formalisation of mathematics, and other academic matters. Short, specific and personally written messages are the most likely to get an answer, and any answer you get will be personally typed by me! Note however that due to the large inflow of emails I receive, I can be slow in replying.</p>
+<p class="caption section">The idea for this page comes from <a href="https://riannedeheide.github.io/contact.html">Rianne de Heide's contact page</a>.</p>
+<script>
+function showEmail() {
+  var user = ["m", "seri"].join(".");
+  var domain = ["rug", "nl"].join(".");
+  var addr = user + "@" + domain;
+  var span = document.getElementById("email-address");
+  span.innerHTML = '<a href="mailto:' + addr + '">' + addr + '</a>';
+  document.getElementById("show-email").style.display = "none";
+}
+</script>

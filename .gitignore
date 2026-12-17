@@ -33,3 +33,11 @@ Temporary Items
 .settings
 
 
+
+#####=== Jekyll ===#####
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+Gemfile.lock
+vendor/

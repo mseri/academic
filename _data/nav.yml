@@ -1,0 +1,21 @@
+- label: Home
+  url: /index.htm
+  title: Home Page
+- label: CV
+  url: /cv.htm
+  title: Curriculum Vitae
+- label: Research
+  url: /pub.htm
+  title: Research
+- label: Teaching
+  url: /teaching.htm
+  title: Teaching
+- label: Public Engagement
+  url: /pe.htm
+  title: Public Engagement
+- label: Misc
+  url: /links.htm
+  title: Useful Links
+- label: Contact
+  url: /contact.htm
+  title: Contact
